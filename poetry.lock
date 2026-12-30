@@ -934,13 +934,13 @@ xml = ["lxml (>=6.0.0)"]
 
 [[package]]
 name = "passlib"
-version = "1.9.6"
+version = "1.10.0"
 description = "Comprehensive password hashing framework supporting over 30 schemes"
 optional = false
 python-versions = ">=3.9"
 files = [
-    {file = "passlib-1.9.6-py3-none-any.whl", hash = "sha256:6eb8d453f04020d45c0e3c8004e9a9d3ee3a95a20a4f228cd0ad4ef8f4f04084"},
-    {file = "passlib-1.9.6.tar.gz", hash = "sha256:f9d440ac69d82781df69bc231b1f48b09f8578766c3baed45d2eb734ae320b46"},
+    {file = "passlib-1.10.0-py3-none-any.whl", hash = "sha256:5c6a8be8e8694327e24bb85bffc9718ab3d20cd167d9ba5320c5de51541de0e9"},
+    {file = "passlib-1.10.0.tar.gz", hash = "sha256:d54418207fc47ff3f32e74cc06935709514bf059e4a03f1827d894f0c1e16af4"},
 ]
 
 [package.dependencies]
